@@ -1,0 +1,35 @@
+image,expected_brand,expected_ingredients,expected_strength,market,quality,local_match_type,local_confidence,local_correct,local_top_candidate,external_status,external_candidate_count,external_brand_match,error,elapsed_seconds
+acemuc_100mg_alphabet.webp,Acemuc,acetylcysteine,100 mg,vi,clear,PRODUCT_MATCH,82,False,Vicks NyQuil Kids COLD and COUGH plus FEVER,success,3,False,,135.5
+acemuc_200mg_alphabet.webp,Acemuc,acetylcysteine,200 mg,vi,clear,UNCERTAIN,85,False,Mucus Relief D,success,6,False,,85.3
+advil_carton_paint2_dailymed.jpg,,,,,,UNCERTAIN,85,False,Children’s Ibuprofen Drug Facts,success,26,False,,630.5
+advil_carton_paint_dailymed.jpg,Advil,ibuprofen,200 mg,international,clear,UNCERTAIN,85,False,Children’s Ibuprofen Drug Facts,success,26,False,,578.8
+advil_lbl52904790_dailymed.jpg,Advil,ibuprofen,200 mg,international,clear,UNCERTAIN,85,False,"Advil Dual Action with Acetaminophen, Travel BASIX",success,9,True,,94.8
+amoxicillin_box_capsule_commons.jpg,Amoxicillin,amoxicillin,500 mg,international,clear,INGREDIENT_ONLY,55,False,Amoxicillin,success,9,True,,107.3
+aspirin_200s_label_dailymed.jpg,Aspirin,aspirin,81 mg,international,clear,UNCERTAIN,95,False,Low Dose Aspirin,success,20,True,,377.7
+aspirin_500s_label_dailymed.jpg,Aspirin,aspirin,81 mg,international,clear,UNCERTAIN,95,False,Low Dose Aspirin,success,20,True,,699.0
+aspirin_enteric_label_dailymed.jpg,Aspirin,aspirin,325 mg,international,clear,,0,False,,no_results,0,False,,306.8
+augmentin_0387_dailymed.jpg,Augmentin,amoxicillin;clavulanate potassium,250 mg / 125 mg,international,clear,UNCERTAIN,90,False,Augmentin,success,11,False,,83.3
+augmentin_0388_dailymed.jpg,Augmentin,amoxicillin;clavulanate potassium,500 mg / 125 mg,international,clear,UNCERTAIN,90,False,Augmentin,success,11,False,,83.7
+augmentin_label100_dailymed.jpg,Augmentin,amoxicillin;clavulanate potassium,125 mg / 5 mL,international,clear,UNCERTAIN,85,False,amoxicillin and clavulanate potassium,success,13,False,,165.4
+claritin_10mg_10ct_dailymed.jpg,Claritin,loratadine,10 mg,international,clear,UNCERTAIN,85,False,loratadine D,success,21,True,,451.2
+claritin_d_12hr_dailymed.jpg,Claritin-D,loratadine;pseudoephedrine sulfate,5 mg / 120 mg,international,clear,PRODUCT_MATCH,95,False,Loratadine and Pseudoephedrine Sulfate,success,34,True,,958.6
+decolgen_nd_alphabet.webp,Decolgen ND,paracetamol;phenylephrine hydrochloride,500 mg / 10 mg,vi,clear,,0,False,,success,6,True,,131.9
+efferalgan_500_alphabet.webp,Efferalgan,paracetamol,500 mg,international,clear,PRODUCT_MATCH,85,False,Panadol Extra 500mg,success,7,False,,301.6
+hapacol_500_caplet_dhg.png,Hapacol,paracetamol,500 mg,vi,clear,UNCERTAIN,84,False,Acetaminophen 500 mg,success,5,True,,318.5
+hapacol_650_alphabet.webp,Hapacol,paracetamol,650 mg,vi,clear,INGREDIENT_ONLY,55,False,Pain Reliever Acetaminophen 500 mg,success,16,True,,174.8
+hapacol_650_dhg_box.png,Hapacol,paracetamol,650 mg,vi,clear,INGREDIENT_ONLY,55,False,Pain Reliever Acetaminophen 500 mg,success,16,False,,344.8
+nurofen_tablets_shelf.jpg,,,,,,UNCERTAIN,90,False,Panadol,success,6,False,,951.5
+panadol_500_alphabet.jpg,Panadol,paracetamol,500 mg,vi,clear,UNCERTAIN,90,False,Panadol,success,6,True,,113.5
+panadol_500_wikimedia.jpg,Panadol,paracetamol,500 mg,international,clear,PRODUCT_MATCH,95,True,Panadol Viên Sủi,success,15,True,,741.3
+panadol_advance_haleon.jpg,Panadol,paracetamol,500 mg,international,clear,PRODUCT_MATCH,95,True,Panadol Viên Sủi,success,17,False,,96.1
+panadol_extra_strength_dailymed.jpg,Panadol,acetaminophen,500 mg,international,clear,UNCERTAIN,95,False,Pain Reliever Acetaminophen 500 mg,success,11,False,,124.3
+panalgan_effer_500_dcl.jpg,Panalgan,paracetamol,500 mg,vi,clear,INGREDIENT_ONLY,55,False,Panadol Viên Sủi,success,15,False,,563.8
+paracetamol_500_dcl_bottle.jpg,Paracetamol,paracetamol,500 mg,vi,clear,INGREDIENT_ONLY,55,False,"AC FAST (PARACETAMOL) CAPSULE, COATED [GRIMANN SA DE CV]",success,11,False,,659.3
+tiffy_dey_alphabet.webp,Tiffy,paracetamol;chlorpheniramine;phenylephrine,500 mg / 2 mg / 10 mg,vi,clear,,0,False,,no_results,0,False,,170.0
+tydol_500_opv.jpg,Tydol,acetaminophen,500 mg,vi,clear,,0,False,,no_results,0,False,,87.3
+tylenol_extra_strength_dailymed_1.jpg,Tylenol,acetaminophen,500 mg,international,clear,UNCERTAIN,85,False,Drug Facts,success,22,False,,601.3
+tylenol_extra_strength_dailymed_2.jpg,Tylenol,acetaminophen,500 mg,international,clear,UNCERTAIN,85,False,Drug Facts,success,22,False,,576.6
+zyrtec_9711_dailymed.jpg,Zyrtec,cetirizine hydrochloride,10 mg,international,clear,PRODUCT_MATCH,95,True,Zyrtec Allergy Relief 10mg,success,11,True,,445.2
+zyrtec_childrens_chewable_dailymed.jpg,Zyrtec,cetirizine hydrochloride,5 mg,international,clear,PRODUCT_MATCH,95,True,Zyrtec Allergy Relief 10mg,success,17,True,,367.4
+zyrtec_d_blister_pack.png,Zyrtec-D,cetirizine hydrochloride;pseudoephedrine hydrochloride,5 mg / 120 mg,international,clear,UNCERTAIN,86,False,Zyrtec Allergy,success,1,False,,236.7
+zyrtec_outer_package_dailymed.jpg,Zyrtec,cetirizine hydrochloride,10 mg,international,clear,PRODUCT_MATCH,95,True,Zyrtec Allergy Relief 10mg,success,11,True,,270.4

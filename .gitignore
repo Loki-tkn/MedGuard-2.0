@@ -1,0 +1,14 @@
+# Local SQLite database and SQLite runtime files
+medguard.db
+medguard.db-wal
+medguard.db-shm
+medguard.db-journal
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Local backup artifacts
+backups/
+
+# Cached official datasets for ingestion
+cache/

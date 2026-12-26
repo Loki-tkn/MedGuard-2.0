@@ -1,0 +1,38 @@
+{
+  "OPENFDA": {
+    "provider": "openFDA (US FDA)",
+    "query": "acetaminophen",
+    "status": "success",
+    "records_returned": 1,
+    "elapsed_seconds": 0.95,
+    "error": null,
+    "base_url": "https://api.fda.gov/"
+  },
+  "DAILYMED": {
+    "provider": "DailyMed (US NLM)",
+    "query": "acetaminophen",
+    "status": "success",
+    "records_returned": 1,
+    "elapsed_seconds": 2.06,
+    "error": null,
+    "base_url": "https://dailymed.nlm.nih.gov/"
+  },
+  "RXNORM": {
+    "provider": "RxNorm / RxNav (US NLM)",
+    "query": "paracetamol",
+    "status": "success",
+    "records_returned": 1,
+    "elapsed_seconds": 1.59,
+    "error": null,
+    "base_url": "https://rxnav.nlm.nih.gov/"
+  },
+  "DAV": {
+    "provider": "Vietnam Drug Administration (DAV) public registration list",
+    "query": "paracetamol",
+    "status": "success",
+    "records_returned": 1,
+    "elapsed_seconds": 1.68,
+    "error": null,
+    "base_url": "https://dichvucong.dav.gov.vn/congbothuoc"
+  }
+}

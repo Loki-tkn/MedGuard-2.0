@@ -1,0 +1,55 @@
+{
+  "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu_count": 16,
+  "memory_gb": 15.7,
+  "dependencies": {
+    "easyocr": {
+      "available": true,
+      "version": "1.7.2"
+    },
+    "paddleocr": {
+      "available": true,
+      "version": "3.7.0"
+    },
+    "paddlepaddle": {
+      "available": false,
+      "error": "No module named 'paddlepaddle'"
+    },
+    "opencv": {
+      "available": true,
+      "version": "4.10.0"
+    },
+    "pyzbar": {
+      "available": true,
+      "version": "0.1.9"
+    },
+    "zxing": {
+      "available": false,
+      "error": "No module named 'zxing'"
+    },
+    "pytesseract": {
+      "available": true,
+      "version": "0.3.13"
+    },
+    "psutil": {
+      "available": true,
+      "version": "7.2.2"
+    },
+    "pandas": {
+      "available": true,
+      "version": "3.0.5"
+    },
+    "Pillow": {
+      "available": true,
+      "version": "12.3.0"
+    }
+  },
+  "zbar_native_library": {
+    "available": false,
+    "error": "Could not find module 'C:\\Users\\trann\\AppData\\Roaming\\Python\\Python314\\site-packages\\pyzbar\\libzbar-64.dll' (or one of its dependencies). Try using the full path with constructor syntax."
+  },
+  "opencv_barcode_module": {
+    "available": true
+  }
+}
