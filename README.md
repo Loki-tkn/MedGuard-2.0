@@ -1,2 +1,5 @@
-[![Watch video demo MedGuard 2.0](https://youtube.com)](https://youtube.com)
+<a href="https://youtube.com" target="_blank">
+  <img src="https://ytimg.com" alt="Watch video demo MedGuard 2.0" width="600" />
+</a>
+
 
